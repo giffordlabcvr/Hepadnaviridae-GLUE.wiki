@@ -15,10 +15,21 @@ We can use the alignment tree to achieve this. Below is an example of how this w
 On the GLUE console, first list the members of the relevant alignment:
 
 ```
-Mode path: /
-GLUE> run file buildGenusLevelProjects.glue
+  Mode path: /
+  GLUE> project hepadnaviridae alignment AL_Hepadnaviridae list member 
+  +===================+======================+=====================+
+  |  alignment.name   | sequence.source.name | sequence.sequenceID |
+  +===================+======================+=====================+
+  | AL_Hepadnaviridae | ncbi-refseqs         | NC_001344           |
+  | AL_Hepadnaviridae | ncbi-refseqs         | NC_003977           |
+  | AL_Hepadnaviridae | ncbi-refseqs         | NC_027922           |
+  | AL_Hepadnaviridae | ncbi-refseqs         | NC_030445           |
+  | AL_Hepadnaviridae | ncbi-refseqs         | NC_030446           |
+  +===================+======================+=====================+
+  AlignmentMembers found: 5
 ```
 
+As expected, there are only five members. Now let's examine how the `AL_Hepadnaviridae` alignment is linked to other alignments by using the `list children` command:
 
 
 
