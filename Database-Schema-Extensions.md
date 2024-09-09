@@ -1,4 +1,3 @@
-Sequences are linked to auxiliary data in [**tabular format**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/tabular/core/hepadna-ncbi-refseqs-side-data.tsv).
 
 | Parameter          | Type      | Definition                                   |
 |--------------------|-----------|----------------------------------------------|
