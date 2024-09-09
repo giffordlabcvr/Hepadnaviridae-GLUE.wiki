@@ -45,3 +45,23 @@ As expected, there are only five members. Now let's examine how the `AL_Hepadnav
    +========================+==========================+
    Alignments found: 5
 ```
+
+As shown, the *Hepadnaviridae* alignment is linked to five "child" alignments, each representing a different hepadnavirus genus. The table lists the constraining reference sequence for each alignment.
+
+Since these alignments are linked, we can use GLUE's `fastaAlignmentExporter` module to link across all alignments and export a codon-level alignment containing all taxa. Here's how you can do this:
+
+```
+   GLUE> project hepadnaviridae module fastaAlignmentExporter
+   OK
+   Mode path: /project/hepadnaviridae/module/fastaAlignmentExporter
+   GLUE> export AL_Hepadnaviridae -r REF_Ortho_MASTER_HBV -f Polymerase -a -e -c -p
+```
+
+### Explanation of the Command:
+
+- **-r**: Specifies the reference sequence (in this case, the project master reference, *HBV*).
+- **-f**: Selects a feature within the specified reference (here, the polymerase gene reading frame).
+- **-a**: Means "all taxa" — used instead of the `-w` option to apply the command to all taxa.
+- **-e**: Excludes empty rows, preventing taxa that do not span the selected feature from being included in the exported alignment.
+- **-c**: This is a crucial option for our example, meaning "export recursively," which includes taxa from child alignments.
+- **-p**: Outputs the result to the console for preview. To export the alignment as a file, use the `-o` option with a file name, as shown below:
