@@ -14,3 +14,6 @@ For each hepadnaviral genus, we have created a 'master' reference sequence, as f
 - **_Herpetohepadnavirus_**: Tibetan frog hepatitis B virus, isolate 243398 ([**NC_030446**](https://www.ncbi.nlm.nih.gov/nuccore/NC_030446))
 - **_Metahepadnavirus_**: Bluegill hepatitis B virus ([**NC_030445**](https://www.ncbi.nlm.nih.gov/nuccore/NC_030445))
 - **_Parahepadnavirus_**: White sucker hepadnavirus, isolate RR173 ([**NC_027922**](https://www.ncbi.nlm.nih.gov/nuccore/NC_027922))
+
+Sequences are linked to auxiliary data in [**tabular format**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/tabular/core/hepadna-ncbi-refseqs-side-data.tsv).
+
