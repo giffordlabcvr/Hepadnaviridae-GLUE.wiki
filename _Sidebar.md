@@ -12,3 +12,7 @@
 3. **[[Sequence-Data]]**
 4. **[[Reference-Sequences]]**
 5. **[[Constrained-Alignment-Tree]]**
+
+## Outputs
+
+1. **[[Phylogenetic-Trees]]**
