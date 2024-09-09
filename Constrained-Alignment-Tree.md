@@ -31,5 +31,17 @@ On the GLUE console, first list the members of the relevant alignment:
 
 As expected, there are only five members. Now let's examine how the `AL_Hepadnaviridae` alignment is linked to other alignments by using the `list children` command:
 
-
-
+```
+   Mode path: /
+   GLUE> project hepadnaviridae alignment AL_Hepadnaviridae list children 
+   +========================+==========================+
+   |          name          |     refSequence.name     |
+   +========================+==========================+
+   | AL_Avihepadnavirus     | REF_Avi_MASTER_DHBV      |
+   | AL_Herpetohepadnavirus | REF_Herpeto_MASTER_tfHBV |
+   | AL_Metahepadnavirus    | REF_Meta_MASTER_bgHBV    |
+   | AL_Orthohepadnavirus   | REF_Ortho_MASTER_HBV     |
+   | AL_Parahepadnavirus    | REF_Para_MASTER_wsHBV    |
+   +========================+==========================+
+   Alignments found: 5
+```
