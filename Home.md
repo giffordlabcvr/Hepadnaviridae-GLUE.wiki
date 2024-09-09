@@ -1,3 +1,6 @@
 Welcome to the Hepadnavirus-GLUE wiki!
 
 Hepadnavirus-GLUE is a [GLUE](http://glue-tools.cvr.gla.ac.uk/) project developed to support comparative genomic and evolutionary analysis of [hepadnaviruses](https://viralzone.expasy.org/9) (family *Hepadnaviridae*).
+
+**Please note**: links to files on GitHub are mainly designed to indicate where these files are located within the repository. To investigate files (e.g., tree files) in the appropriate software context, we recommend [**downloading the entire repository**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/zipball/master) and browsing locally.
+
