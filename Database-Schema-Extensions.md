@@ -1,4 +1,8 @@
-Hepadnavirus-GLUE extends GLUE's [**core schema**](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) through the incorporation of a number of additional fields in the sequence table, and a custom table: 'isolate_data'. These schema extensions are defined [**here**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/glue/build/hepadnaSchemaExtensions.glue). The isolate_data table is linked to the main 'sequence' table via the sequence ID field. It contains information pertaining to viral isolates, e.g., species sampled, date, and location of sample.
+Hepadnavirus-GLUE extends GLUE's [**core schema**](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) through the incorporation of additional fields in the sequence table, and a custom table: 'isolate_data'.
+
+These schema extensions are defined [**here**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/glue/build/hepadnaSchemaExtensions.glue). 
+
+The isolate_data table is linked to the main 'sequence' table via the sequence ID field. It contains information pertaining to viral isolates, e.g., species sampled, date, and location of sample.
 
 ## Fields added to 'sequence' table
 
