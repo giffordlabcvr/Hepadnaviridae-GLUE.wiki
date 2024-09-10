@@ -13,10 +13,10 @@ Hepadnavirus-GLUE extends GLUE's [**core schema**](http://glue-tools.cvr.gla.ac.
 | _genus_             | VARCHAR   | Taxonomy - virus genus                       |
 | _clade_             | VARCHAR   | Taxonomy - virus clade                       |
 
-
 ## Fields included in 'isolate_data' table
 
-
+| Parameter          | Type      | Definition                                   |
+|--------------------|-----------|----------------------------------------------|
 | _isolate_name_      | VARCHAR   | Name of the virus isolate this sequence is derived from |
 | _host_sci_name_     | VARCHAR   | Species (Latin binomial) virus was isolated from |
 | _host_name_         | VARCHAR   | Species (common name) virus was isolated from          |
