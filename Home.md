@@ -4,7 +4,6 @@ Welcome to the **Hepadnavirus-GLUE** User Guide!
 
 Hepadnavirus-GLUE is a [GLUE](http://glue-tools.cvr.gla.ac.uk/) project developed to support comparative genomic and evolutionary analysis of [hepadnaviruses](https://viralzone.expasy.org/9) (family *Hepadnaviridae*).
 
-**Hepadnaviruses** are a diverse group of small DNA viruses that infect a wide range of species, including humans and animals. While many hepadnaviruses are significant pathogens, some are also being developed for therapeutic purposes.
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Hepadnavirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
