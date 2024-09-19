@@ -4,7 +4,7 @@ Welcome to the **Hepadnavirus-GLUE** User Guide!
 
 **Hepadnavirus-GLUE** is a **[GLUE](http://glue-tools.cvr.gla.ac.uk/)** project developed to support comparative genomic analysis of **[hepadnaviruses](https://viralzone.expasy.org/9)**.
 
-**Hepadnaviruses** (family *Hepadnaviridae*) are a family of small, enveloped DNA viruses. They are unique among DNA viruses due to their replication process, which involves reverse transcription, a step more commonly associated with retroviruses. The most well-known member of this family is hepatitis B virus (HBV), which causes hepatitis B in humans.
+**Hepadnaviruses** (family *Hepadnaviridae*) are a family of small, enveloped DNA viruses. They are unique among DNA viruses due to their replication process, which involves reverse transcription, a step more commonly associated with retroviruses. The most well-known member of this family is **hepatitis B virus (HBV)**, which causes hepatitis B in humans.
 
 Comparative genomics offers a powerful toolkit for understanding the biology, evolution, and pathogenicity of hepadnaviruses. It can uncover crucial information for developing therapies, vaccines, and prevention strategies, while also providing a broader understanding of virus-host interactions and viral evolution.
 
