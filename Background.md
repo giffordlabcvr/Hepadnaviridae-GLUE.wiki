@@ -4,7 +4,7 @@
 
 Comparative genomics plays a crucial role in hepadnavirus research by enabling scientists to investigate genetic variation across different hepadnavirus strains and species. The GLUE software framework provides an extensible platform for implementing comparative genomic analysis of viruses in an efficient, standardised and reproducible way. GLUE projects not only integrate key data items such as sequences, alignments, and genome feature annotations, but also establish complex semantic links between these data items using a relational database. This foundation prepares sequences and their associated data for computational analysis, minimizing the need for labor-intensive pre-processing and enabling streamlined workflows.
 
-Hepadnavirus-GLUE is a dedicated resource built within this framework, designed to facilitate comparative analysis of hepadnavirus genomes, providing researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment.
+**Hepadnavirus-GLUE** is a dedicated resource built within this framework, designed to facilitate comparative analysis of hepadnavirus genomes, providing researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment.
 
 ### Comparative Genomics and Hepadnavirus Research
 
