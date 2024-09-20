@@ -16,7 +16,6 @@ Reflecting this, analysis of eHBVs has proven immensely informative with respect
 
 * **Evolution**: Endogenous viral sequences can inform our understanding of contemporary viruses in a wide variety of ways. Perhaps most importantly, EVEs allow calibration of the long-term evolutionary history of virus groups, which greatly influences how we understand their biology. 
 
-* **Metagenomics**: The eHBV sequences collated here can be used to exclude any potential 'false positive' hits (i.e. sequences that seem to represent new hepadnaviruses but in fact derive from genomic DNA). In addition, when new hepadnavirus species are identified, inclusion of EVEs in phylogenetic analyses can often provide useful information about their broader ecology and evolution, including (uniquely) their long-term evolution.
-
 * **Genomics**: eHBVs are not only useful genetic markers, several lines of evidence indicate they may have, or have had, functional roles as host alleles. The prevalence of multicopy eHBV lineages in some species suggests that germline incorporation of hepadnavirus sequences might have influenced the evolution of host genomes in important ways.
 
+* **Metagenomics**: The eHBV sequences collated here can be used to exclude any potential 'false positive' hits (i.e. sequences that seem to represent new hepadnaviruses but in fact derive from genomic DNA). In addition, when new hepadnavirus species are identified, inclusion of EVEs in phylogenetic analyses can often provide useful information about their broader ecology and evolution, including (uniquely) their long-term evolution.
