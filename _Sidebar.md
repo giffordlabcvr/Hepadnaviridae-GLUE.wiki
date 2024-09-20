@@ -14,7 +14,7 @@
 5. **[[Constrained-Alignment-Tree]]**
 6. **[[Phylogenetic-Trees]]**
 
-## Paleovirus Project
+## EVE Extension Project
 
 1. **[Background](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/EVE-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Hepadnavirus-Schema-Extensions)**
