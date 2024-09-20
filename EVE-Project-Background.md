@@ -22,6 +22,8 @@ Currently, the distribution and diversity of hepadnavirus-related sequences in a
 
 The Hepadnavirus-GLUE-EVE project is designed to provide a comprehensive and accessible resource for the analysis of eHBV sequences. Key features include:
 
+- **GLUE Framework Integration:** As part of the Hepadnavirus-GLUE project, the information contained in this repository can be accessed via GLUE's command layer, minimizing the need for labor-intensive pre-processing and enabling streamlined workflows.
+
 - **Standardized Nomenclature:** A consistent naming system for eHBV loci to ensure clarity and interoperability across studies.
   
 - **Genomic Mapping:** A detailed map showing the precise genomic locations of all known eHBV loci, aiding in comparative genomic studies.
