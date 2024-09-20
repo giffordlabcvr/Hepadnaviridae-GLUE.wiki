@@ -4,7 +4,7 @@
 
 ### Endogenous hepadnaviruses
 
-Vertebrate genomes contain DNA sequences derived from hepadnaviruses. These **‘endogenous hepatitis B viruses’ (eHBVs)** are thought to have originated via ‘germline incorporation’ events in which DNA sequences derived from ancient hepadnaviruses were integrated into chromosomal DNA of germline cells and subsequently inherited as novel host alleles. eHBV sequences are in some ways equivalent to hepadnavirus ‘fossils’ in that they provide a source of retrospective information about the distant ancestors of modern hepadnaviruses. 
+Endogenous viral elements (EVEs) are virus-derived sequences that occur in the germline genomes of cellular organisms. EVEs derived from a diverse range of virus families have been identified, and in vertebrate species, these include hepadnaviruses. These **‘endogenous hepatitis B viruses’ (eHBVs)** are thought to have originated via ‘germline incorporation’ events in which DNA sequences derived from ancient hepadnaviruses were integrated into chromosomal DNA of germline cells and subsequently inherited as novel host alleles. eHBV sequences are in some ways equivalent to hepadnavirus ‘fossils’ in that they provide a source of retrospective information about the distant ancestors of modern hepadnaviruses. 
 
 Currently, the distribution and diversity of hepadnavirus-related sequences in animal genomes remains incompletely characterized. Progress in characterising these elements has been hampered by the challenges encountered attempting to analyse their fragmentary and degenerated sequences. **Hepadnavirus-GLUE-EVE** aims to address these issues.
 
@@ -19,6 +19,6 @@ Currently, the distribution and diversity of hepadnavirus-related sequences in a
 * **EVE discovery**: Using the eHBV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel eHBV elements.
 
 
-### The Hepadnaviridae-GLUE-EVE project
+### The EVE extension of Hepadnavirus-GLUE
 
 
