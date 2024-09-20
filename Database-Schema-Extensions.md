@@ -2,7 +2,7 @@
 
 These schema extensions are defined [**here**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/glue/build/hepadnaSchemaExtensions.glue). 
 
-The isolate_data table is linked to the main 'sequence' table via the sequence ID field. It contains information pertaining to viral isolates, e.g., species sampled, date, and location of sample.
+The  'isolate_data' table is linked to the main 'sequence' table via the sequence ID field. It contains information pertaining to viral isolates, e.g., species sampled, date, and location of sample.
 
 ## Fields added to 'sequence' table
 
