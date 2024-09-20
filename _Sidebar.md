@@ -16,7 +16,7 @@
 
 ## Paleovirus Project
 
-1. **[Background](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Hepadnavirus-GLUE-EVE-Project-Background)**
+1. **[Background](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/EVE-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Hepadnavirus-Schema-Extensions)**
 3. **[Sequences](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Paleovirus-Sequences)**
 4. **[Genome Features](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Paleovirus-Genome-Features)**
