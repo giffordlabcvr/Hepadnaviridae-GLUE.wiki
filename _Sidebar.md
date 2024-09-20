@@ -5,7 +5,7 @@
 3. **[[Requirements]]**
 4. **[[Installation]]**
 
-## Components
+## Core Project
 
 1. **[[Database-Schema-Extensions]]**
 2. **[[Genome-Features]]**
