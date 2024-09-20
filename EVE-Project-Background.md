@@ -18,7 +18,17 @@ Currently, the distribution and diversity of hepadnavirus-related sequences in a
 
 * **EVE discovery**: Using the eHBV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel eHBV elements.
 
+### What the Hepadnavirus-GLUE EVE Extension Offers:
 
-### The EVE extension of Hepadnavirus-GLUE
+The Hepadnavirus-GLUE-EVE project is designed to provide a comprehensive and accessible resource for the analysis of eHBV sequences. Key features include:
 
+- **Standardized Nomenclature:** A consistent naming system for eHBV loci to ensure clarity and interoperability across studies.
+  
+- **Genomic Mapping:** A detailed map showing the precise genomic locations of all known eHBV loci, aiding in comparative genomic studies.
+
+- **Paleovirus Consensus Genomes:** Annotated consensus genomes for the ancient hepadnaviruses that gave rise to the eHBVs, offering a reconstructed view of these viral ancestors.
+
+- **Sequence Alignments:** Pre-aligned eHBV sequences and modern hepadnavirus genomes to facilitate comparative analysis.
+
+- **Evolutionary Phylogenies:** Phylogenetic trees illustrating the evolutionary relationships between eHBV sequences and extant hepadnaviruses, shedding light on the long-term co-evolution of these viruses with their hosts.
 
