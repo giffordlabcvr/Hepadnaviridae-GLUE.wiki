@@ -20,7 +20,7 @@ Currently, the distribution and diversity of hepadnavirus-related sequences in a
 
 ### What the Hepadnavirus-GLUE EVE Extension Offers:
 
-The **[Hepadnavirus-GLUE-EVE project](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE)** is designed to provide a comprehensive and accessible resource for the analysis of eHBV sequences. Key features include:
+The **[Hepadnavirus-GLUE-EVE](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE)** project is designed to provide a comprehensive and accessible resource for the analysis of eHBV sequences. Key features include:
 
 - **GLUE Framework Integration:** As part of the Hepadnavirus-GLUE project, the information contained in this repository can be accessed via GLUE's command layer, minimizing the need for labor-intensive pre-processing and enabling streamlined workflows.
 
