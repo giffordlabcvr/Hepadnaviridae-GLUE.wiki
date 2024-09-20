@@ -8,7 +8,7 @@ Comparative genomics plays a crucial role in hepadnavirus research by enabling s
 
 ### Comparative Genomics and Hepadnavirus Research
 
-Comparative genomics can provide valuable insights into hepadnavirus research by analyzing the genetic similarities and differences across various hepadnavirus species, strains, and hosts. This approach allows researchers to uncover evolutionary relationships, functional elements in the genome, and mechanisms of pathogenicity. Here are several ways comparative genomics can inform hepadnavirus research:
+Comparative genomics can provide valuable insights into hepadnavirus research. By examining the genetic similarities and differences across various hepadnavirus species, strains, and hosts, researchers can uncover evolutionary relationships, functional elements in the genome, and mechanisms of pathogenicity. Here are several ways comparative genomics can inform hepadnavirus research:
 
 1. **Understanding Virus Evolution and Host Adaptation**:
 
