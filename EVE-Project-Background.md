@@ -17,3 +17,5 @@ We have incorporated into this project a set of principles for organising the he
 * **Genomics**: eHBVs are not only useful genetic markers, several lines of evidence indicate they may have, or have had, functional roles as host alleles. The prevalence of multicopy eHBV lineages in some species suggests that germline incorporation of hepadnavirus sequences might have influenced the evolution of host genomes in important ways.
 
 * **Virus discovery**: When new hepadnavirus species are identified, inclusion of EVEs in phylogenetic analyses can provide useful contextual information. Addionally, the eHBV sequences collated here can be used to exclude any potential 'false positive' hits that arise in metagenomics-driven virus discovery efforts (i.e. sequences that seem to represent new hepadnaviruses but in fact derive from genomic DNA).
+
+* **EVE discovery**: Using the eHBV sequences provided here as 'probes' for in silico genome screenig may enable the detection of novel eHBV elements.
