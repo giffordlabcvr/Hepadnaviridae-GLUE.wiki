@@ -1,4 +1,4 @@
-**Hepadnavirus-GLUE** contains [**reference sequences**](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_reference) for all known hepadnavirus species.
+**Hepadnavirus-GLUE** contains reference sequences for all known hepadnavirus species.
 
 > Left to right: Recent research has identified divergent hepadnaviruses in:
 > (i) [icefish](https://www.sciencedirect.com/science/article/pii/S1931312817303025) and
