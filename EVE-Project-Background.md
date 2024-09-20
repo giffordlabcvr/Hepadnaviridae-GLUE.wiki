@@ -9,3 +9,13 @@ Whole genome sequencing has revealed the presence of DNA sequences derived from 
 Currently, the distribution and diversity of hepadnavirus-related sequences in animal genomes remains incompletely characterized. Progress in characterising these elements has been hampered by the challenges encountered attempting to analyse their fragmentary and degenerated sequences. **Hepadnavirus-GLUE-EVE** aims to address these issues.
 
 We have incorporated into this project a set of principles for organising the hepadnavirus 'fossil record', and a protocol through which it can be accessed and collaboratively developed.
+
+Reflecting this, analysis of eHBVs has proven immensely informative with respect to the long-term evolutionary history of hepadnaviruses. For example, in a recent study (Lytras _et al_, 2020), we uncovered evidence that the genus _Avihepadnavirus_ comprises at least four distinct subgroups, each of which has circulated widely among avian species at some point during the Cenozoic Era. Each subgroup is characterised by a distinct type of Surface protein.
+
+### Relevance to molecular biological studies of hepadnaviruses
+
+#### Evolution
+
+Endogenous viral sequences can inform our understanding of contemporary viruses in a wide variety of ways. Perhaps most importantly, EVEs allow calibration of the long-term evolutionary history of virus groups, which greatly influences how we understand their biology.
+
+Importantly, once time calibrations have been established, a far richer range of comparative genomic studies can be performed. By examining variation in the light of a known evolutionary history, these studies can provide invaluable insights into the biological mechanisms through which viruses replicate and spread.
