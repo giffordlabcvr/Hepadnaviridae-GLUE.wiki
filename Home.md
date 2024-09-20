@@ -24,6 +24,6 @@ Comparative genomics offers a powerful toolkit for understanding the biology, ev
 To begin using Hepadnavirus-GLUE for comparative genomic analysis, follow these steps:
 
 1. **Install GLUE**: First, install the GLUE software framework, which forms the backbone of Hepadnavirus-GLUE. You can either opt for a native installation or use Docker, depending on your preferences and system setup.
-2. **Download and Import the Core Project** Once GLUE is installed, download the Hepadnavirus-GLUE core project, which contains the essential hepadnavirus sequences, annotations, and alignment data. After downloading, import the core project into GLUE to start working with the data.
+2. **Download and Import the Core Project**: Once GLUE is installed, download the Hepadnavirus-GLUE core project, which contains the essential hepadnavirus sequences, annotations, and alignment data. After downloading, import the core project into GLUE to start working with the data.
 3. **Optionally Build Project Extensions**:  Hepadnavirus-GLUE can be extended with additional datasets and analysis tools. For example, you can add the Hepadnavirus-GLUE-EVE extension, which integrates endogenous viral element (EVE) sequences derived from hepadnaviruses, enabling the exploration of viral elements embedded in host genomes.
 
