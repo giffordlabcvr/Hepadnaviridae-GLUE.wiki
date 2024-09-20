@@ -21,4 +21,5 @@
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Hepadnavirus-Schema-Extensions)**
 3. **[Sequences](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Paleovirus-Sequences)**
 4. **[Reference Sequences](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Paleovirus-Reference-Sequences)**
-5. **[[Paleovirus Nomenclature]]**
+5. **[Multiple Sequence Alignments](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/eHBV-Virus-MSAs)**
+6. **[[Paleovirus Nomenclature]]**
