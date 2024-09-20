@@ -1,6 +1,6 @@
 **Hepadnavirus-GLUE** contains reference sequences for all known hepadnavirus species.
 
-![Hepadnavirus host species](./images/hepadna-hosts-3.png)
+![Hepadnavirus host species](./images/hepadna-hosts-3.jpg)
 
 > Left to right: Recent research has identified divergent hepadnaviruses in: (i) [icefish](https://www.sciencedirect.com/science/article/pii/S1931312817303025) and (ii) [spiny lizards](https://www.sciencedirect.com/science/article/pii/S1931312817303025). Viruses closely related to hepatitis B virus, which infects humans, have been identified in a wide range of mammals including (iii) [woolly monkeys](https://www.pnas.org/content/95/10/5757) and (iv) [duikers](https://www.mdpi.com/1999-4915/11/3/279).
 
