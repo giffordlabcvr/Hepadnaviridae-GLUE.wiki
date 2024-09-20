@@ -19,3 +19,10 @@ Reflecting this, analysis of eHBVs has proven immensely informative with respect
 Endogenous viral sequences can inform our understanding of contemporary viruses in a wide variety of ways. Perhaps most importantly, EVEs allow calibration of the long-term evolutionary history of virus groups, which greatly influences how we understand their biology.
 
 Importantly, once time calibrations have been established, a far richer range of comparative genomic studies can be performed. By examining variation in the light of a known evolutionary history, these studies can provide invaluable insights into the biological mechanisms through which viruses replicate and spread.
+
+#### Metagenomics
+
+Firstly, the eHBV sequences collated here can be used to exclude any potential 'false positive' hits (i.e. sequences that seem to represent new hepadnaviruses but in fact derive from genomic DNA).
+
+In addition, when new hepadnavirus species are identified, inclusion of EVEs in phylogenetic analyses can often provide useful information about their broader ecology and evolution, including (uniquely) their long-term evolution.
+
