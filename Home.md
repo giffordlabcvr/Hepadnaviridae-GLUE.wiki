@@ -2,11 +2,11 @@ Welcome to the **[Hepadnavirus-GLUE](https://github.com/giffordlabcvr/Hepadnavir
 
 ### Project Overview
 
+**Hepadnavirus-GLUE is a **[GLUE](http://glue-tools.cvr.gla.ac.uk/)** project developed to support comparative genomic analysis of [hepadnaviruses](https://viralzone.expasy.org/9)**.
+
 **Hepadnaviruses** (family *Hepadnaviridae*) are a family of small, enveloped DNA viruses. The most well-known member of this family is **hepatitis B virus (HBV)**, which causes hepatitis B in humans.
 
 Comparative genomics offers a powerful toolkit for understanding the biology, evolution, and pathogenicity of hepadnaviruses. It can uncover crucial information for developing therapies, vaccines, and prevention strategies, while also providing a broader understanding of virus-host interactions and viral evolution.
-
-**Hepadnavirus-GLUE is a **[GLUE](http://glue-tools.cvr.gla.ac.uk/)** project developed to support comparative genomic analysis of [hepadnaviruses](https://viralzone.expasy.org/9)**.
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Hepadnavirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
