@@ -10,9 +10,9 @@ Currently, the distribution and diversity of hepadnavirus-related sequences in a
 
 We have incorporated into this project a set of principles for organising the hepadnavirus 'fossil record', and a protocol through which it can be accessed and collaboratively developed.
 
-### Relevance to molecular biological studies of hepadnaviruses
+### Relevance to hepadnavirus research
 
-* **Evolution**: Endogenous viral sequences can inform our understanding of contemporary viruses in a wide variety of ways. Perhaps most importantly, EVEs allow calibration of the long-term evolutionary history of virus groups, which greatly influences how we understand their biology. 
+* **Evolution**: EVEs provide insights into the long-term evolutionary history of virus groups, which greatly influences how we understand their biology. 
 
 * **Genomics**: eHBVs are not only useful genetic markers, several lines of evidence indicate they may have, or have had, functional roles as host alleles. The prevalence of multicopy eHBV lineages in some species suggests that germline incorporation of hepadnavirus sequences might have influenced the evolution of host genomes in important ways.
 
