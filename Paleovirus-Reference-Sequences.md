@@ -1,5 +1,5 @@
 
 We constructed consensus sequences for paleoviruses by aligning eHBV sequences derived from the same initial germline colonisation event—i.e. orthologs in distinct species, and paralogs that have arisen via intragenomic duplication.
 
-Reference sequence data in tabular format are [**here**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/tabular/build/eve/ehbv-refseqs-side-data.tsv).
+Reference sequence data in tabular format are [**here**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE/blob/master/tabular/build/eve/ehbv-refseqs-side-data.tsv).
 
