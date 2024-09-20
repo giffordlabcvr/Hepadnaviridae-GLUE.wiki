@@ -22,7 +22,7 @@ Importantly, once time calibrations have been established, a far richer range of
 
 #### Metagenomics
 
-Firstly, the eHBV sequences collated here can be used to exclude any potential 'false positive' hits (i.e. sequences that seem to represent new hepadnaviruses but in fact derive from genomic DNA).
+The eHBV sequences collated here can be used to exclude any potential 'false positive' hits (i.e. sequences that seem to represent new hepadnaviruses but in fact derive from genomic DNA).
 
 In addition, when new hepadnavirus species are identified, inclusion of EVEs in phylogenetic analyses can often provide useful information about their broader ecology and evolution, including (uniquely) their long-term evolution.
 
