@@ -26,7 +26,7 @@ The Hepadnavirus-GLUE-EVE project is designed to provide a comprehensive and acc
 
 - **Standardized Nomenclature:** A consistent naming system for eHBV loci to ensure clarity and interoperability across studies.
   
-- **Genomic Mapping:** A detailed map showing the precise genomic locations of all known eHBV loci, aiding in comparative genomic studies.
+- **Genomic Mapping:** A detailed map showing the precise genomic locations of all known eHBV loci in published whole genome sequence assemblies, aiding in comparative genomic studies.
 
 - **Paleovirus Consensus Genomes:** Annotated consensus genomes for the ancient hepadnaviruses that gave rise to the eHBVs, offering a reconstructed view of these viral ancestors.
 
