@@ -2,7 +2,7 @@ Welcome to the **[Hepadnavirus-GLUE](https://github.com/giffordlabcvr/Hepadnavir
 
 ### Project Overview
 
-**Hepadnaviruses** (family *Hepadnaviridae*) are a family of small, enveloped DNA viruses. They are unique among DNA viruses due to their replication process, which involves reverse transcription, a step more commonly associated with retroviruses. The most well-known member of this family is **hepatitis B virus (HBV)**, which causes hepatitis B in humans.
+**Hepadnaviruses** (family *Hepadnaviridae*) are a family of small, enveloped DNA viruses. The most well-known member of this family is **hepatitis B virus (HBV)**, which causes hepatitis B in humans.
 
 Comparative genomics offers a powerful toolkit for understanding the biology, evolution, and pathogenicity of hepadnaviruses. It can uncover crucial information for developing therapies, vaccines, and prevention strategies, while also providing a broader understanding of virus-host interactions and viral evolution.
 
