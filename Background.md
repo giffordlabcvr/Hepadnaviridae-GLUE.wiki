@@ -27,7 +27,7 @@ Comparative genomics can provide valuable insights into hepadnavirus research. B
 
 4. **Tracking Virus Evolution During Infection**:
 
-    - **Quasispecies Dynamics**: HBV often exists as a "quasispecies," a population of closely related viral variants within an infected individual. Comparative genomics can track these variants over time, helping researchers understand viral evolution during infection, the emergence of drug-resistant mutants, or the development of chronic disease.
+    - **Virus Population Dynamics**: HBV often exists as a "swarm" of closely related viral variants within an infected individual. Comparative genomics can track these variants over time, helping researchers understand viral evolution during infection, the emergence of drug-resistant mutants, or the development of chronic disease.
     - **Viral Integration**: In chronic HBV infections, the virus can integrate its DNA into the host genome, contributing to liver disease and cancer. Comparative genomic analysis of integrated viral sequences across different patients or hosts can shed light on the integration process and its consequences.
 
 5. **Development of Antivirals and Vaccines**:
