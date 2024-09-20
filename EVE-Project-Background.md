@@ -17,3 +17,8 @@ Currently, the distribution and diversity of hepadnavirus-related sequences in a
 * **Virus discovery**: When new hepadnavirus species are identified, inclusion of EVEs in phylogenetic analyses can provide useful contextual information. Addionally, the eHBV sequences collated here can be used to exclude any potential 'false positive' hits that arise in metagenomics-driven virus discovery efforts (i.e. sequences that seem to represent new hepadnaviruses but in fact derive from genomic DNA).
 
 * **EVE discovery**: Using the eHBV sequences provided here as 'probes' for in silico genome screening may enable the detection of novel eHBV elements.
+
+
+### The Hepadnaviridae-GLUE-EVE project
+
+
