@@ -1,4 +1,4 @@
-![Timeline of hepadnavirus evolution](./images/hepadnavirus-header.jpg)
+![Timeline of hepadnavirus evolution](./images/hepadnavirus-eve-header.png)
 
 > Timeline of hepadnavirus evolution. The inset panel shows the evolutionary relationships of hepadnavirus genera, the larger tree is a time-calibrated evolutionary tree of vertebrates. Geological eras are indicated by background shading. The scale bar shows time in millions of years before present.  For details see <a target="_blank" href="https://academic.oup.com/ve/advance-article/doi/10.1093/ve/veab012/6157734">Lytras <i>et al</i></a> (2020). Mya=Million years ago. 
 
