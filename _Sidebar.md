@@ -11,8 +11,9 @@
 2. **[[Genome-Features]]**
 3. **[[Sequence-Data]]**
 4. **[[Reference-Sequences]]**
-5. **[[Constrained-Alignment-Tree]]**
-6. **[[Phylogenetic-Trees]]**
+5. **[[Multiple Sequence Alignments]]**
+6. **[[Constrained-Alignment-Tree]]**
+7. **[[Phylogenetic-Trees]]**
 
 ## EVE Extension Project
 
