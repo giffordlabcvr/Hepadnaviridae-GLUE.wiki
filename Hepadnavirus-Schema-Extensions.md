@@ -1,6 +1,11 @@
-The EVE-focussed project layer extends Hepadnavirus-GLUE's schema with tables capturing EVE-specific data.
+**Hepadnaviridae-GLUE-EVE** extends Hepadnavirus-GLUE's schema with custom tables for capturing EVE-specific data.
 
-These extensions are defined in [this file](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE/blob/main/glue/build/eve/ehbvSchemaExtensions.glue) and comprise two custom tables: 'locus_data' and 'refcon_data'.
+Schema extensions are defined in [this project build file](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE/blob/main/glue/build/eve/ehbvSchemaExtensions.glue).
+
+The extsensions comprise two custom tables:
+
+1. 'locus_data'
+2. 'refcon_data'
 
 Both these custom tables are linked to the main 'sequence' table via the 'sequenceID' field.
 
