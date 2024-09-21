@@ -1,4 +1,4 @@
-The Hepadnavirus-GLUE project contains comprehensive alignments of eHBV and virus sequences.
+The Hepadnavirus-GLUE project contains multiple sequence alignments linking all known eHBV and virus sequences.
 
 Exported alignments can be accessed at the links below.
 
