@@ -7,13 +7,13 @@
 
 ## Core Project
 
-1. **[[Database-Schema-Extensions]]**
-2. **[[Genome-Features]]**
-3. **[[Sequence-Data]]**
-4. **[[Reference-Sequences]]**
+1. **[[Database Schema Extensions]]**
+2. **[[Genome Features]]**
+3. **[[Sequence Data]]**
+4. **[[Reference Sequences]]**
 5. **[[Multiple Sequence Alignments]]**
-6. **[[Constrained-Alignment-Tree]]**
-7. **[[Phylogenetic-Trees]]**
+6. **[[Constrained Alignment Tree]]**
+7. **[[Phylogenetic Trees]]**
 
 ## EVE Extension Project
 
