@@ -1,3 +1,8 @@
+The Hepadnavirus-GLUE project contains comprehensive alignments of eHBV and virus sequences.
+
+Exported alignments can be accessed at the links below.
+
+
 **Nucleotide level data:**
 
 | Taxonomic group      | Full-length eHBV                                                                                   | Core codons                                                                                 | Surface codons                                                                                 | Pol codons                                                                                     |
