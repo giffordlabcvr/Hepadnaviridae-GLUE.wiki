@@ -18,7 +18,7 @@
 ## EVE Extension Project
 
 1. **[Background](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/EVE-Project-Background)**
-2. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Hepadnavirus-Schema-Extensions)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/eHBV-Project-Schema-Extensions)**
 3. **[Sequences](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Paleovirus-Sequences)**
 4. **[Reference Sequences](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Paleovirus-Reference-Sequences)**
 5. **[Multiple Sequence Alignments](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/eHBV-Virus-MSAs)**
