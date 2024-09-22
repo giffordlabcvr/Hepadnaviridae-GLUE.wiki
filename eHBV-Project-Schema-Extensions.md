@@ -16,8 +16,8 @@ The **sequence** table of GLUE's core schema was extended to include the followi
 
 | Parameter            | Type      | Definition                                      |
 |----------------------|-----------|-------------------------------------------------|
-| *refcon_data*        | LINK      | Link to the refcon_data table containing summary information about individual EFV insertions |
-| *locus_data*         | LINK      | Link to the locus_data table containing EFV locus-specific information               |
+| *refcon_data*        | LINK      | Link to the refcon_data table containing summary information about individual eHBV insertions |
+| *locus_data*         | LINK      | Link to the locus_data table containing eHBV locus-specific information               |
 
 ### Refcon Data table
 
