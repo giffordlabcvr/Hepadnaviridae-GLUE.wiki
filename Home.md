@@ -10,7 +10,7 @@ Comparative genomics offers a powerful toolkit for understanding the biology, ev
 
 **Hepadnavirus-GLUE** leverages the GLUE software framework - a flexible, extensible, and standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Hepadnavirus-GLUE facilitates  computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
-**Note**: Those specifically interested in **hepatitis B virus (HBV)** may want to investigate [**HBV-GLUE**](https://github.com/giffordlabcvr/HBV-GLUE) and [**NCBI-HBV-GLUE**](https://github.com/giffordlabcvr/NCBI-HBV-GLUE). This family of GLUE projects was developed specifically for HBV and incorporates a **graphical user interface (GUI)** ([**HBV-GLUE-WEB**](https://github.com/giffordlabcvr/HBV-GLUE-WEB)), which allows users to browse and interrogate the underlying GLUE database via a web browser. The University of Glasgow hosts a web instance of the [**GUI version of HBV-GLUE**](http://hbv-glue.cvr.gla.ac.uk/).
+**Note**: Those specifically interested in **HBV** may want to investigate [**HBV-GLUE**](https://github.com/giffordlabcvr/HBV-GLUE) and [**NCBI-HBV-GLUE**](https://github.com/giffordlabcvr/NCBI-HBV-GLUE). This family of GLUE projects was developed specifically for HBV and incorporates a **graphical user interface (GUI)** ([**HBV-GLUE-WEB**](https://github.com/giffordlabcvr/HBV-GLUE-WEB)), which allows users to browse and interrogate the underlying GLUE database via a web browser. The University of Glasgow hosts a web instance of the [**GUI version of HBV-GLUE**](http://hbv-glue.cvr.gla.ac.uk/).
 
 ### Key Features
 
