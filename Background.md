@@ -6,8 +6,6 @@ Comparative genomics plays a crucial role in hepadnavirus research by enabling s
 
 **Hepadnavirus-GLUE** is a dedicated resource built within this framework, designed to facilitate comparative analysis of hepadnavirus genomes. It aims to provide researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment.
 
-**Note**: Those specifically interested in **hepatitis B virus (HBV)** may want to investigate [**HBV-GLUE**](https://github.com/giffordlabcvr/HBV-GLUE) and [**NCBI-HBV-GLUE**](https://github.com/giffordlabcvr/NCBI-HBV-GLUE). This family of GLUE projects was developed specifically for HBV and incorporates a **graphical user interface (GUI)** ([**HBV-GLUE-WEB**](https://github.com/giffordlabcvr/HBV-GLUE-WEB)), which allows users to browse and interrogate the underlying GLUE database via a web browser. The University of Glasgow hosts a web instance of the [**GUI version of HBV-GLUE**](http://hbv-glue.cvr.gla.ac.uk/).
-
 ### Comparative Genomics and Hepadnavirus Research
 
 Comparative genomics can provide valuable insights into hepadnavirus research. By examining the genetic similarities and differences across various hepadnavirus species, strains, and hosts, researchers can uncover evolutionary relationships, functional elements in the genome, and mechanisms of pathogenicity. Here are several ways comparative genomics can inform hepadnavirus research:
