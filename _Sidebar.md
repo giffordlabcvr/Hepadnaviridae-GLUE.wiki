@@ -5,7 +5,7 @@
 3. **[[Requirements]]**
 4. **[[Installation]]**
 
-## Core Project
+## Hepadnavirus Core Project
 
 1. **[[Database Schema Extensions]]**
 2. **[[Genome Features]]**
