@@ -46,15 +46,15 @@ We can also navigate into alignment objects, as shown here:
 
 ```
 Mode path: /project/hepadnaviridae
-GLUE> alignment AL_GENUS_Proto
+GLUE> alignment AL_GENUS_Avihepadnavirus
 OK
-Mode path: /project/hepadnaviridae/alignment/AL_GENUS_Proto
+Mode path: /project/hepadnaviridae/alignment/AL_GENUS_Avihepadnavirus
 ```
 
 This will make new command options available - as revealed by tab command completion:
 
 ```
-Mode path: /project/hepadnaviridae/alignment/AL_GENUS_Proto
+Mode path: /project/hepadnaviridae/alignment/AL_GENUS_Avihepadnavirus
 GLUE> 
 add                amino-acid         clear              commit             config             
 console            count              data-util          demote             derive             
