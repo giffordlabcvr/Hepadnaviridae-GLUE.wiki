@@ -42,3 +42,5 @@ Comparative genomics can provide valuable insights into hepadnavirus research. B
 7. **Zoonotic Potential**:
 
     - **Cross-Species Transmission**: Comparative genomics can help assess the risk of cross-species transmission by identifying genetic factors that allow hepadnaviruses to jump between species, as seen in some cases where animal viruses have infected humans. This could provide insights into the potential zoonotic risk of animal hepadnaviruses.
+
+* * * * *
