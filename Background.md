@@ -44,7 +44,7 @@ Hepadnavirus-GLUE is designed to facilitate comprehensive comparative genomic an
 
 1.  **Phylogenetic Analysis:** Integration with RAXML enables users to construct detailed phylogenetic trees from hepadnavirus genomic data. Pre-configured alignments and reference sequences allow for precise control over alignment partitions, while the use of GLUE command files simplifies complex phylogenetic workflows, making advanced analyses more accessible.
 
-2.  **Host Range, Tropism & Pathogenesis:** Hepadnavirus-GLUE supports investigations into host specificity, tissue tropism, and pathogenicity using standardized reference genomes. By facilitating comparative analysis across multiple strains, researchers can identify genetic factors driving these traits, enhancing understanding of virus-host interactions.
+2.  **Host Range, Tropism & Pathogenesis:** Hepadnavirus-GLUE supports investigations into host specificity, tissue tropism, and pathogenicity using standardized reference genomes. By facilitating comparative analysis across multiple strains, this resource can help researchers to identify genetic factors driving these traits, enhancing understanding of virus-host interactions.
 
 3.  **Immune Evasion & Vaccine Development:** Users can explore mutation hotspots and conserved regions critical for immune evasion and antigenic variation. This information is vital for designing effective vaccines or therapeutics targeting essential viral regions and for monitoring the evolutionary response of hepadnaviruses to immune pressures.
 
