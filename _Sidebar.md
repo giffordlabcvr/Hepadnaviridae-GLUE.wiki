@@ -15,7 +15,7 @@
 
 ## Hepadnavirus Core Project
 
-1. **[[Database Schema Extensions]]**
+1. **[[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Database-Schema-Extensions)**
 2. **[[Genome Features]]**
 3. **[[Sequence Data]]**
 4. **[[Reference Sequences]]**
