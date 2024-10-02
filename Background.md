@@ -36,4 +36,28 @@ Comparative genomics is a powerful tool for advancing hepadnavirus research by r
 7.  **Zoonotic Potential:**
 
     -   Comparative genomics helps assess the risk of cross-species transmission, revealing genetic factors that enable hepadnaviruses to jump between species and pose zoonotic risks.
+
+
+### Hepadnavirus-GLUE and Comparative Genomics
+
+Hepadnavirus-GLUE is designed to facilitate comprehensive comparative genomic analyses of hepadnaviruses, offering standardized datasets and robust analytical tools. Researchers can leverage these features to explore hepadnavirus diversity, evolution, and pathogenicity across various species and strains. Key features include:
+
+1.  **Phylogenetic Analysis:** Integration with RAXML enables users to construct detailed phylogenetic trees from hepadnavirus genomic data. Pre-configured alignments and reference sequences allow for precise control over alignment partitions, while the use of GLUE command files simplifies complex phylogenetic workflows, making advanced analyses more accessible.
+
+2.  **Host Range, Tropism & Pathogenesis:** Hepadnavirus-GLUE supports investigations into host specificity, tissue tropism, and pathogenicity using standardized reference genomes. By facilitating comparative analysis across multiple strains, researchers can identify genetic factors driving these traits, enhancing understanding of virus-host interactions.
+
+3.  **Immune Evasion & Vaccine Development:** Users can explore mutation hotspots and conserved regions critical for immune evasion and antigenic variation. This information is vital for designing effective vaccines or therapeutics targeting essential viral regions and for monitoring the evolutionary response of hepadnaviruses to immune pressures.
+
+4.  **Genetic Variation Exploration:** Hepadnavirus-GLUE provides a flexible system for defining genome feature coordinates, allowing for high-resolution exploration of genetic variation. Commands for querying amino acid frequencies can be combined with genome feature coordinates, enabling stratified analyses using 'where' clauses to filter and organize sequence data effectively.
+
+5.  **Functional Genomics:** The platform provides tools and data for examining genetic variation in relation to evolutionary history, protein structure, and host immune responses. Hepadnavirus-GLUE thus facilitates the identification and analysis of functional elements, shedding light on how specific mutations impact viral replication and pathogenicity.
+
+6.  **Variation Scanning:** Hepadnavirus-GLUE enables researchers to define sequence variations using regular expressions (REGEX) and scan extensive datasets for these variations. This feature is particularly useful for identifying mutations across consensus or reference sequences and for analyzing deep sequencing data.
+
+7.  **Epidemiology & Outbreak Tracking:** The tool supports real-time tracking of hepadnavirus spread and the emergence of new strains by comparing outbreak genomes with reference data. Such comparisons can inform epidemiological studies, assist in outbreak management, and guide the development of updated vaccines.
+
+8.  **Customizable Analysis Pipelines:** Researchers can tailor datasets and analysis workflows for specific hepadnavirus species or strains. Hepadnavirus-GLUE allows the scripting of multi-step processes, including alignment, feature annotation, and phylogeny construction, ensuring reproducibility and streamlining future analyses.
+
+By providing these features, Hepadnavirus-GLUE equips researchers with the necessary tools to tackle a diverse range of comparative genomics questions, from evolutionary investigations to epidemiological tracking, all within a cohesive and adaptable framework.
+
 * * * * *
