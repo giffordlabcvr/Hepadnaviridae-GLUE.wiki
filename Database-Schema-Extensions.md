@@ -4,7 +4,7 @@ These schema extensions are defined [**here**](https://github.com/giffordlabcvr/
 
 The `isolate_data` table is linked to the main  `sequence` table via the sequence ID field. It contains information pertaining to viral isolates, e.g., species sampled, date, and location of sample.
 
-## Fields added to `sequence` table
+### Fields added to `sequence` table
 
 | Parameter          | Type      | Definition                                   |
 |--------------------|-----------|----------------------------------------------|
@@ -17,7 +17,7 @@ The `isolate_data` table is linked to the main  `sequence` table via the sequenc
 | _genus_             | VARCHAR   | Taxonomy - virus genus                       |
 | _clade_             | VARCHAR   | Taxonomy - virus clade                       |
 
-## Fields included in `isolate_data` table
+### Fields included in `isolate_data` table
 
 | Parameter          | Type      | Definition                                   |
 |--------------------|-----------|----------------------------------------------|
