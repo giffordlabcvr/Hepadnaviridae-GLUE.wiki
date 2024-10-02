@@ -1,3 +1,5 @@
+### Overview
+
 **Hepadnavirus-GLUE** extends GLUE's [**core schema**](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) through the incorporation of additional fields in the sequence table, and a custom table: `isolate_data`.
 
 These schema extensions are defined [**here**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/glue/build/hepadnaSchemaExtensions.glue). 
