@@ -37,7 +37,7 @@ A custom table was defined to capture reference/consensus sequence-associated in
 
 ### Locus Data table
 
-A custom table was defined to capture EFV locus-associated information, as follows:
+A custom table was defined to capture eHBV locus-associated information, as follows:
 
 | Parameter                  | Type      | Definition                                      |
 |----------------------------|-----------|-------------------------------------------------|
