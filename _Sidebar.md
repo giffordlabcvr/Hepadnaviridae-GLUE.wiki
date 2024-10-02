@@ -13,7 +13,7 @@
 4. **[[Scripting Layer]]**
 5. **[[Variations]]**
 
-## Hepadnavirus Core Project
+## Core Project
 
 1. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Database-Schema-Extensions)**
 2. **[[Genome Features]]**
