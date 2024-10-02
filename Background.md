@@ -6,7 +6,7 @@ Comparative genomics plays a crucial role in hepadnavirus research by enabling s
 
 **Hepadnavirus-GLUE** is a dedicated resource built within this framework, designed to facilitate comparative analysis of hepadnavirus genomes. It aims to provide researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment.
 
-**Comparative Genomics and Hepadnavirus Research**
+### Comparative Genomics and Hepadnavirus Research
 
 Comparative genomics is a powerful tool for advancing hepadnavirus research by revealing evolutionary relationships, identifying functional genomic elements, and uncovering mechanisms of pathogenicity. Key areas where comparative genomics informs hepadnavirus studies include:
 
