@@ -10,8 +10,8 @@
 1. **[Project Data Model](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Core-Schema)**
 2. **[Interacting with Projects](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Navigating-and-Querying)**
 3. **[Alignment Tree Concept](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Alignment-Tree)**
-4. **[[Scripting Layer]]**
-5. **[[Variations]]**
+4. **[[Variations]]**
+5. **[[Scripting Layer]]**
 
 ## Core Project
 
