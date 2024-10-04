@@ -1,5 +1,7 @@
 ### 1\. The GLUE Engine and Command Layer
 
+* * * * *
+
 GLUE contains an interactive **command layer** that serves as its public interface, enabling users (and client programs) to manipulate data in GLUE projects. The command layer provides a range of productivity-oriented features such as automatic command completion, command history and interactive paging through tabular data. 
 
 Projects within GLUE are structured according to an underlying [data model](https://github.com/giffordlabcvr/Hepadnavirus-GLUE/wiki/Core-Schema), and users interact with data objects using a command-line interface (the GLUE console).
@@ -22,6 +24,8 @@ Projects found: 1
 
 
 ### 2\. Navigation
+
+* * * * *
 
 You can navigate into a specific data object, such as the hepadnaviridae project, via the GLUE console. For example, if you type the following command and press return, the mode path will update as shown:
 
@@ -90,6 +94,8 @@ Mode path: /
 
 
 ### 3\. Executing Commands
+
+* * * * *
 
 The command line interface provides a means to interact with project data items. For example, alignments can be listed using the following command:
 
