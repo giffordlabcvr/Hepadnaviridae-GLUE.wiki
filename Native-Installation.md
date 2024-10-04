@@ -37,6 +37,8 @@ GLUE>
 
 ### Local Build Option 
 
+* * * * *
+
 If you prefer to build the project locally from scratch, follow these steps:
 
 1. **Navigate to the Hepadnavirus-GLUE Directory** 
