@@ -1,7 +1,3 @@
-### Overview
-
-* * * * *
-
 **Hepadnavirus-GLUE-EVE** extends Hepadnavirus-GLUE's schema with custom tables for capturing EVE-specific data.
 
 Schema extensions are defined in [this project build file](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE/blob/main/glue/build/eve/ehbvSchemaExtensions.glue).
