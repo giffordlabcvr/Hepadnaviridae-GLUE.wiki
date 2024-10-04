@@ -3,7 +3,9 @@
 1. **[Home](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
-4. **[[Installation]]**
+4. **[Native Installation](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Native-Installation)**
+5. **[Docker Installation](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Docker-Installation)**
+
 
 ## GLUE Concepts
 
