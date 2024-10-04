@@ -10,7 +10,7 @@ The project-specific extensions comprise two **custom tables**:
 
 Both these custom tables are linked to the main `sequence` table via the 'sequenceID' field.
 
-#### Extensions to `sequence` Table
+### Extensions to `sequence` Table
 
 * * * * *
 
@@ -21,7 +21,7 @@ The `sequence` table of GLUE's core schema was extended to include the following
 | *refcon_data*        | LINK      | Link to the refcon_data table containing summary information about individual eHBV insertions |
 | *locus_data*         | LINK      | Link to the locus_data table containing eHBV locus-specific information               |
 
-#### Fields included in `refcon_data` Table 
+### Fields included in `refcon_data` Table 
 
 * * * * *
 
