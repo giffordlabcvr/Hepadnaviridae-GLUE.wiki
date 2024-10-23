@@ -1,4 +1,4 @@
-Welcome to the **[Hepadnavirus-GLUE](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE)** User Guide!
+Welcome to the **Hepadnavirus-GLUE** User Guide!
 
 ### Project Overview
 
