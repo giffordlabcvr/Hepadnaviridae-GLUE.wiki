@@ -65,3 +65,5 @@ Since these alignments are linked, we can use GLUE's `fastaAlignmentExporter` mo
 - **-e**: Excludes empty rows, preventing taxa that do not span the selected feature from being included in the exported alignment.
 - **-c**: This is a crucial option for our example, meaning "export recursively," which includes taxa from child alignments.
 - **-p**: Outputs the result to the console for preview. To export the alignment as a file, use the `-o` option with a file name, as shown below:
+
+* * * * *
