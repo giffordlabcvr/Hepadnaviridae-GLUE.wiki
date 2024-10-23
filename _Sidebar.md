@@ -11,7 +11,7 @@
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Core-Schema)**
 2. **[[Command Layer]]**
-3. **[[Moduless]]**
+3. **[[Modules]]**
 4. **[Alignments](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Alignment-Tree)**
 5. **[[Variations]]**
 6. **[[Scripting Layer]]**
