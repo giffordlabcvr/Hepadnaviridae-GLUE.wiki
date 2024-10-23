@@ -10,7 +10,7 @@ Welcome to the **Hepadnavirus-GLUE** User Guide!
 
 Comparative genomics offers a powerful toolkit for understanding the biology, evolution, and pathogenicity of hepadnaviruses. It can uncover crucial information for developing therapies, vaccines, and prevention strategies, while also providing a broader understanding of virus-host interactions and viral evolution.
 
-**Hepadnavirus-GLUE** leverages the GLUE software framework - a flexible, extensible, and standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Hepadnavirus-GLUE facilitates  computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
+**Hepadnavirus-GLUE** leverages the GLUE software framework - a flexible, extensible, and standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Hepadnavirus-GLUE facilitates   comparative genomics analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
 ### Key Features
 
