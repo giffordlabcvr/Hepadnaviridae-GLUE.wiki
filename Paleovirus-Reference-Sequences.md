@@ -3,5 +3,6 @@ We constructed consensus sequences for paleoviruses by aligning eHBV sequences d
 
 Reference sequence data in tabular format are [**here**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE/blob/master/tabular/eve/ehbv-refseqs-side-data.tsv).
 
+The reference sequences in FASTA format are **[here](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE/tree/main/sources/fasta-refseqs-ehbv)**.
 
 * * * * *
