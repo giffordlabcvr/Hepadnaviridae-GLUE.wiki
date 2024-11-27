@@ -1,8 +1,6 @@
 Welcome to the **Hepadnavirus-GLUE** User Guide!
 
-### Project Overview
-
-* * * * *
+## Project Overview
 
 **Hepadnavirus-GLUE is a **[GLUE](http://glue-tools.cvr.gla.ac.uk/)** project developed to support comparative genomic analysis of [hepadnaviruses](https://viralzone.expasy.org/9)**.
 
