@@ -6,17 +6,7 @@
 4. **[Native Installation](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Native-Installation)**
 5. **[Docker Installation](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Docker-Installation)**
 
-
-## GLUE Concepts
-
-1. **[Project Data Model](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Core-Schema)**
-2. **[[Command Layer]]**
-3. **[[Modules]]**
-4. **[Alignments](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Alignment-Tree)**
-5. **[[Variations]]**
-6. **[[Scripting Layer]]**
-
-## Core Project
+## Hepadnavirus Core Project
 
 1. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Database-Schema-Extensions)**
 2. **[[Genome Features]]**
@@ -35,13 +25,26 @@
 5. **[Multiple Sequence Alignments](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/eHBV-Virus-MSAs)**
 6. **[[Paleovirus Nomenclature]]**
 
+* * * * *
 
-## Reference
+## GLUE Concepts
+
+1. **[Project Data Model](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Core-Schema)**
+2. **[[Command Layer]]**
+3. **[[Modules]]**
+4. **[Alignments](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Alignment-Tree)**
+5. **[[Variations]]**
+6. **[[Scripting Layer]]**
+
+## GLUE Command Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
 3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
-4. **[ICTV *Hepadnaviridae*](https://ictv.global/report/chapter/hepadnaviridae/hepadnaviridae)**
+
+## Reference Data
+
+1. **[ICTV *Hepadnaviridae*](https://ictv.global/report/chapter/hepadnaviridae/hepadnaviridae)**
 
 * * * * *
 
