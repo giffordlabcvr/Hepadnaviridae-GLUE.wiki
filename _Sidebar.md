@@ -10,11 +10,8 @@
 
 1. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Database-Schema-Extensions)**
 2. **[[Project Data]]**
-3. **[[Sequence Data]]**
-4. **[[Reference Sequences]]**
-5. **[[Multiple Sequence Alignments]]**
-6. **[[Constrained Alignment Tree]]**
-7. **[[Phylogenetic Trees]]**
+3. **[[Constrained Alignment Tree]]**
+4. **[[Phylogenetic Trees]]**
 
 ## EVE Extension Project
 
