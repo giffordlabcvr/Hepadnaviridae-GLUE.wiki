@@ -32,3 +32,12 @@ For each hepadnaviral genus, we have created a 'master' reference sequence, as f
 Reference sequences in the core project are linked to auxiliary data in [**tabular format**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/tabular/hepadna-ncbi-refseqs-side-data.tsv).
 
 * * * * *
+
+## Multiple Sequence Alignments 
+
+Multiple sequence alignments constructed in this study are linked together using GLUE's [**alignment tree**](./alignmenttree.html) data structure. Alignments in the project include:
+
+1. A [**root**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/alignments/root/hepadnaviridae.aln.fna) alignment constructed to represent proposed homologies between representative members of major hepadnavirus lineages.
+2. [**Genus-level**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/tree/master/alignments/internal/) alignments constructed to represent proposed homologies between the genomes of representative members of specific hepadnavirus genera.
+
+* * * * *
