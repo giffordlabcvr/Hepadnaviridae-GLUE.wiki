@@ -22,7 +22,15 @@ A prebuilt version of the Hepadnavirus-GLUE database is available in the reposit
 Once you have done this, start the GLUE command line interpreter and check to see if the project is there.
 
 ```
-
+Mode path: /
+GLUE> list project 
++================+=====================================+
+|      name      |             description             |
++================+=====================================+
+| hepadnaviridae | GLUE project for the Hepadnaviridae |
++================+=====================================+
+Projects found: 1
+Mode path: /
 
 ```
 
