@@ -1,3 +1,5 @@
+## Genome Features
+
 Hepadnaviruses have a **[small, circular DNA genome](https://viralzone.expasy.org/9)** ~3 kilobases (Kb) in length.
 
 The genome is characterized by a highly streamlined organization incorporating extensive gene overlap - the open reading frame (ORF) encoding the viral **polymerase (P)** protein occupies most of the genome and typically overlaps at least one of the ORFs encoding the **core (C)**, and **surface (S)** proteins.
