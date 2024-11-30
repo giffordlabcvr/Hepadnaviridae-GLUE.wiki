@@ -19,6 +19,3 @@ Reference sequence data in tabular format are [**here**](https://github.com/giff
 The reference sequences in FASTA format are **[here](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE/tree/main/sources/fasta-refseqs-ehbv)**.
 
 * * * * *
-
-
-* * * * *
