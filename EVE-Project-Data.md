@@ -65,5 +65,3 @@ The third component of the ID defines the set of host species in which the ortho
 
 
 * * * * *
-
-* * * * *
