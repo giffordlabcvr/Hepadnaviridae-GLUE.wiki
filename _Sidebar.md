@@ -8,8 +8,9 @@
 
 ## Hepadnavirus Core Project
 
-1. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Database-Schema-Extensions)**
-2. **[[Project Data]]**
+1. **[[Project Settings]]**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki/Database-Schema-Extensions)**
+3. **[[Project Data]]**
 
 ## EVE Extension Project
 
