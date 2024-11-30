@@ -2,12 +2,12 @@
 
 Hepadnaviruses have a **[small, circular DNA genome](https://viralzone.expasy.org/9)** ~3 kilobases (Kb) in length. The genome is characterized by a highly streamlined organization incorporating extensive gene overlap - the open reading frame (ORF) encoding the viral **polymerase (P)** protein occupies most of the genome and typically overlaps at least one of the ORFs encoding the **core (C)**, and **surface (S)** proteins.
 
-Hepadnavirus-GLUE incorporates a [**standard set of hepadnavirus genome features**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/glue/build/hepadnaFeatures.glue) and defines **[their locations](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/glue/build/hepadnaExplicitFeatureLocations.glue)** on reference genome sequences for each hepadnavirus species.
+Hepadnavirus-GLUE incorporates a [**standard set of hepadnavirus genome features**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/glue/build/hepadnaFeatures.glue).
 
 
 * * * * *
 
-## Sequences & Metadata
+## Reference Sequences & Metadata
 
 The sequence data in this project are organized into multiple distinct sources. Each source contains data in either GenBank XML or plain FASTA format. The type of data is indicated by the name of the source (all GenBank XML sources contain 'ncbi' in the name).
 
@@ -25,7 +25,9 @@ GenBank XML files are imported into this project directly from [**NCBI GenBank**
 - **_Metahepadnavirus_**: Bluegill hepatitis B virus ([**NC_030445**](https://www.ncbi.nlm.nih.gov/nuccore/NC_030445))
 - **_Parahepadnavirus_**: White sucker hepadnavirus, isolate RR173 ([**NC_027922**](https://www.ncbi.nlm.nih.gov/nuccore/NC_027922))
 
-Reference sequences in the core project are linked to auxiliary data in [**tabular format**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/tabular/hepadna-ncbi-refseqs-side-data.tsv).
+We defined **[the locations](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/glue/build/hepadnaExplicitFeatureLocations.glue)** of genome features (see above) on master reference sequences.
+
+Reference sequence are linked to auxiliary data in [**tabular format**](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/blob/master/tabular/hepadna-ncbi-refseqs-side-data.tsv).
 
 * * * * *
 
