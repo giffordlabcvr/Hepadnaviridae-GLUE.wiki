@@ -9,7 +9,7 @@ Hepadnavirus-GLUE incorporates a [**standard set of hepadnavirus genome features
 
 * * * * *
 
-## Sequence Data
+## Sequences & Metadata
 
 The sequence data in this project are organized into multiple distinct sources. Each source contains data in either GenBank XML or plain FASTA format. The type of data is indicated by the name of the source (all GenBank XML sources contain 'ncbi' in the name).
 
